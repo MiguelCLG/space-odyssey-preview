@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797507238|80835463';
+const CACHE_VERSION = '1797508973|77197052';
 /** @type {string} */
 const CACHE_PREFIX = 'SpaceOdyssey-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
